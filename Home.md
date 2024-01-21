@@ -5,8 +5,6 @@
 * Ulepszyć metodę podziału zadań między sobą
 * Lepiej zarządzać czasem
 
-## Co powinniśmy przestać robić?
-* Zostawiać zadania na ostatnią chwilę
 
 ## Co powinniśmy kontynuować robić?
 * Robić spotkania online dotyczące najważniejszych części projektu
